@@ -69,4 +69,6 @@ There is another resource that I saw in a lot of places is [https://github.com/w
     
     After this, try running the above command again.
     
-4. Next obvious step would be run yolov7 model. Its should be pretty straight forward from here. Just clone the repo [https://github.com/Ankur-singh/myyolov7](https://github.com/Ankur-singh/myyolov7) , update the *dataset.py* file and you should be good to go.
+4. Next obvious step would be run yolov7 model. Its should be pretty straight forward from here. Just clone the repo [https://github.com/Ankur-singh/myyolov7](https://github.com/Ankur-singh/myyolov7) , update the *dataset.py* file and you should be good to go. 
+
+**Note:** The good thing is that the author of the [dockerfile-yolov5-jetson](https://github.com/otamajakusi/dockerfile-yolov5-jetson) maintains a separate branch called `feature/yolov7` in which, the dockerfile is updated for yolov7 model and some other version bumps. 
