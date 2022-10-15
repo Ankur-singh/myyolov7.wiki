@@ -65,8 +65,8 @@ You should be able to see your camera feed. The most important thing is that itâ
 6. Now that we have a working docker container, letâ€™s try to run yolov7 model inside it. Run the following code from inside the container
     
 ```bash
-wget https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7-tiny.pt
-python3.8 detect.py --source 0 --weights yolov7-tiny.pt
+wget https://github.com/Ankur-singh/myyolov7/releases/download/v0.1/yolov7-tiny.pt
+python3.8 detectMulti.py --source 0 --weights yolov7-tiny.pt --no-trace
 ```
     
 If you get `AttributeError: 'NoneType' object has no attribute 'shape'` error then it's because CV2 is not able to capture the image from the camera. There can be many possible reasons for it, often times a good starting point is to check the following:
